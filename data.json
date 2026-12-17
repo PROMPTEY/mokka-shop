@@ -1,0 +1,157 @@
+{
+  "shop": {
+    "name": "Mokka Store",
+    "tagline": "кофе, чай и всё для уютных вечеров",
+    "support": "@mokka_support",
+    "delivery_price": 299,
+    "free_delivery_from": 3000
+  },
+  "categories": [
+    {
+      "id": 1,
+      "emoji": "☕️",
+      "title": "Кофе",
+      "count": 4
+    },
+    {
+      "id": 2,
+      "emoji": "🍵",
+      "title": "Чай",
+      "count": 2
+    },
+    {
+      "id": 3,
+      "emoji": "🍰",
+      "title": "Сладости",
+      "count": 3
+    },
+    {
+      "id": 4,
+      "emoji": "🏺",
+      "title": "Посуда",
+      "count": 3
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "title": "Эфиопия Иргачеффе",
+      "description": "Светлая обжарка, во вкусе — бергамот, персик и цветочный мёд.\nСпособ приготовления: воронка, аэропресс.\n\n• Вес: 250 г\n• Обжарка: светлая\n• Кислотность: высокая",
+      "price": 890,
+      "old_price": 1090,
+      "badge": "ХИТ",
+      "photo": "assets/ethiopia.jpg"
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "title": "Колумбия Уила",
+      "description": "Сбалансированный вкус: молочный шоколад, карамель, орех.\nУниверсальный вариант под эспрессо и фильтр.\n\n• Вес: 250 г\n• Обжарка: средняя",
+      "price": 790,
+      "old_price": 0,
+      "badge": "",
+      "photo": "assets/colombia.jpg"
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "title": "Бленд «Утро»",
+      "description": "Мягкий бленд для турки и гейзера. Шоколад, чернослив, миндаль.\n\n• Вес: 1 кг\n• Обжарка: средняя",
+      "price": 2190,
+      "old_price": 2590,
+      "badge": "-15%",
+      "photo": "assets/blend-utro.jpg"
+    },
+    {
+      "id": 4,
+      "category_id": 2,
+      "title": "Сенча Грин",
+      "description": "Зелёный чай с травяной свежестью и сливочным финишем.\nЗаваривать при 75 °C, 2 минуты.\n\n• Вес: 100 г",
+      "price": 640,
+      "old_price": 0,
+      "badge": "NEW",
+      "photo": "assets/sencha.jpg"
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "title": "Улун с молочным вкусом",
+      "description": "Тёплый сливочный аромат, сладкое послевкусие.\n\n• Вес: 100 г",
+      "price": 720,
+      "old_price": 0,
+      "badge": "",
+      "photo": "assets/oolong.jpg"
+    },
+    {
+      "id": 6,
+      "category_id": 3,
+      "title": "Круассан с миндалём",
+      "description": "Двойная расстойка, 64 слоя теста, миндальный крем.\nПечём каждое утро.\n\n• Вес: 120 г",
+      "price": 290,
+      "old_price": 0,
+      "badge": "УТРО",
+      "photo": "assets/croissant.jpg"
+    },
+    {
+      "id": 7,
+      "category_id": 3,
+      "title": "Чизакейк «Нью-Йорк»",
+      "description": "Плотная текстура, сливочный сыр и ваниль.\n\n• Кусок: 150 г",
+      "price": 390,
+      "old_price": 470,
+      "badge": "",
+      "photo": "assets/cheesecake.jpg"
+    },
+    {
+      "id": 8,
+      "category_id": 3,
+      "title": "Набор макарун",
+      "description": "6 штук: фисташка, малина, шоколад, лаванда, лимон, ваниль.\n\n• Вес набора: 180 г",
+      "price": 850,
+      "old_price": 0,
+      "badge": "ПОДАРОК",
+      "photo": "assets/macarons.jpg"
+    },
+    {
+      "id": 9,
+      "category_id": 4,
+      "title": "Керамическая кружка 300 мл",
+      "description": "Толстые стенки держат тепло, приятная матовая глазурь.\nМожно в посудомойку.\n\n• Объём: 300 мл",
+      "price": 1290,
+      "old_price": 0,
+      "badge": "",
+      "photo": "assets/mug.jpg"
+    },
+    {
+      "id": 10,
+      "category_id": 4,
+      "title": "Фарфоровый чайник 700 мл",
+      "description": "Встроенный фильтр, тонкий носик, крышка на петле.\n\n• Объём: 700 мл",
+      "price": 2490,
+      "old_price": 2990,
+      "badge": "",
+      "photo": "assets/teapot.jpg"
+    },
+    {
+      "id": 11,
+      "category_id": 4,
+      "title": "Воронка V60 керамика",
+      "description": "Классическая спираль, размер 02, белая керамика.\n\n• Размер: 02\n• На 1-4 чашки",
+      "price": 1590,
+      "old_price": 0,
+      "badge": "",
+      "photo": "assets/v60.jpg"
+    },
+    {
+      "id": 12,
+      "category_id": 1,
+      "title": "Гейзерная кофеварка 3 чашки",
+      "description": "Алюминий, удобная ручка, подходит для газа и электрики.\n\n• Объём: 150 мл",
+      "price": 1890,
+      "old_price": 2290,
+      "badge": "-20%",
+      "photo": "assets/moka.jpg"
+    }
+  ]
+}
