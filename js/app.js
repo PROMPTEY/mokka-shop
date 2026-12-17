@@ -671,7 +671,7 @@
     if (state.mode === "static") {
       const telegram = window.Telegram?.WebApp;
       if (!telegram || typeof telegram.sendData !== "function") {
-        toast("Откройте магазин из Telegram");
+        toast("Заказ отправится, если открыть витрину кнопкой «🛍 Открыть витрину» в чате");
         return;
       }
       const payload = {
